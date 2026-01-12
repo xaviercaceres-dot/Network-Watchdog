@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Mon Jan 12 14:00:02 2026 as: /usr/lib/nmap/nmap -&#45;privileged -sn -oX /home/kali/watchdog/scan_2026-01-12_14-00.xml 192.168.100.0/24 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -&#45;privileged -sn -oX /home/kali/watchdog/scan_2026-01-12_14-00.xml 192.168.100.0/24" start="1768244402" startstr="Mon Jan 12 14:00:02 2026" version="7.95" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.100.1" addrtype="ipv4"/>
+<address addr="DC:BB:96:16:1A:40" addrtype="mac" vendor="Full Solution Telecom"/>
+<hostnames>
+</hostnames>
+<times srtt="79456" rttvar="79456" to="397280"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.100.2" addrtype="ipv4"/>
+<address addr="DE:96:28:D3:43:93" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="29282" rttvar="29282" to="146410"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.100.6" addrtype="ipv4"/>
+<address addr="FA:92:AC:7C:47:2C" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="169777" rttvar="169777" to="848885"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.100.9" addrtype="ipv4"/>
+<address addr="84:1B:77:BF:58:51" addrtype="mac" vendor="Intel Corporate"/>
+<hostnames>
+</hostnames>
+<times srtt="264071" rttvar="264071" to="1320355"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.100.17" addrtype="ipv4"/>
+<address addr="66:5C:2F:67:57:65" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="246394" rttvar="136606" to="792818"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.100.20" addrtype="ipv4"/>
+<address addr="2A:64:B7:6E:E3:F2" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="424938" rttvar="435683" to="2167670"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.100.24" addrtype="ipv4"/>
+<address addr="04:EA:56:10:66:43" addrtype="mac" vendor="Intel Corporate"/>
+<hostnames>
+</hostnames>
+<times srtt="1327" rttvar="5000" to="100000"/>
+</host>
+<host><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="192.168.100.22" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</host>
+<runstats><finished time="1768244427" timestr="Mon Jan 12 14:00:27 2026" summary="Nmap done at Mon Jan 12 14:00:27 2026; 256 IP addresses (8 hosts up) scanned in 25.17 seconds" elapsed="25.17" exit="success"/><hosts up="8" down="248" total="256"/>
+</runstats>
+</nmaprun>
