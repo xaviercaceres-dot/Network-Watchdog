@@ -1,0 +1,6 @@
+.env
+*.xml
+*.txt
+*.log
+*.swp
+!autorizados.txt
